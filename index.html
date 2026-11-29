@@ -395,8 +395,13 @@
     "상금 공모전": "contest", "공모전": "contest",
     "외주": "work", "부업": "work", "외주·부업": "work", "외주/부업": "work", "일감": "work"
   };
-  var STATE_LABEL = { done: "응모 완료", pending: "진행·대기", won: "당첨", lost: "낙첨" };
-  var STATE_DONE_LABEL = { done: "제출 완료", pending: "진행·대기", won: "선정·당첨", lost: "탈락" };
+  var STATE_LABELS = {
+    all:     { done: "응모·제출 완료", pending: "진행·대기", won: "당첨·수상", lost: "낙첨·탈락" },
+    free:    { done: "응모 완료", pending: "진행·대기", won: "당첨", lost: "낙첨" },
+    contest: { done: "제출 완료", pending: "진행·대기", won: "선정·수상", lost: "탈락" },
+    work:    { done: "지원 완료", pending: "진행·대기", won: "채택", lost: "탈락" }
+  };
+  function labelsFor(cat) { return STATE_LABELS[cat] || STATE_LABELS.free; }
 
   var state = { data: [], cat: "all", filter: "all", q: "", view: "cards" };
 
@@ -509,11 +514,7 @@
     }
     return true;
   }
-  function stateLabel(e) {
-    if (e._cat === "work") return STATE_DONE_LABEL[e._state];
-    if (e._cat === "contest" && e._state === "done") return "제출 완료";
-    return STATE_LABEL[e._state];
-  }
+  function stateLabel(e) { return labelsFor(e._cat)[e._state] || e._state; }
   function catOf(e) { return CAT_BY_ID[e._cat] || CATS[0]; }
 
   /* ---------- render: stats ---------- */
@@ -530,7 +531,7 @@
       { k: "전체 기록", v: all.length, bar: "var(--accent)", tail: "건" },
       { k: "응모·제출 완료", v: done, bar: "var(--c-done)", tail: "건" },
       { k: "진행·대기", v: pending, bar: "var(--c-wait)", tail: soon ? "건 · 임박 " + soon : "건" },
-      { k: "당첨", v: won, bar: "var(--c-won)", tail: "건" }
+      { k: "당첨·채택", v: won, bar: "var(--c-won)", tail: "건" }
     ];
     var box = document.getElementById("stats");
     box.textContent = "";
@@ -584,12 +585,13 @@
   /* ---------- render: status filters ---------- */
   function renderFilters() {
     var pool = state.data.filter(function (e) { return inCat(e, state.cat); });
+    var L = labelsFor(state.cat);
     var tabs = [
       { id: "all", label: "전체", n: pool.length },
-      { id: "pending", label: "진행·대기", n: pool.filter(function (e) { return e._state === "pending"; }).length },
-      { id: "done", label: state.cat === "work" ? "지원 완료" : "응모·제출 완료", n: pool.filter(function (e) { return e._state === "done"; }).length },
-      { id: "won", label: state.cat === "contest" ? "선정·수상" : "당첨", n: pool.filter(function (e) { return e._state === "won"; }).length },
-      { id: "lost", label: state.cat === "contest" ? "탈락" : "낙첨", n: pool.filter(function (e) { return e._state === "lost"; }).length },
+      { id: "pending", label: L.pending, n: pool.filter(function (e) { return e._state === "pending"; }).length },
+      { id: "done", label: L.done, n: pool.filter(function (e) { return e._state === "done"; }).length },
+      { id: "won", label: L.won, n: pool.filter(function (e) { return e._state === "won"; }).length },
+      { id: "lost", label: L.lost, n: pool.filter(function (e) { return e._state === "lost"; }).length },
       { id: "urgent", label: "마감임박", n: pool.filter(function (e) { return matches(e, "urgent", ""); }).length }
     ];
     var box = document.getElementById("filters");
