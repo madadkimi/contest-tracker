@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T03:13:00+09:00",
+  "updated_at": "2026-11-30T14:05:00+09:00",
   "entries": [
     {
       "id": "evt-20261130-healing1375",
@@ -36,6 +36,18 @@
       "status": "준비 중 (가이드 메일 발송·리마인드 등록 완료)",
       "result": "미제출",
       "note": "Track 02 피커프로젝트(빌리니) / Track 01 개인(Figma 제품) 동시 검토 중"
+    },
+    {
+      "id": "cnt-20270104-toyota-directorscut",
+      "type": "모빌리티·영상 공모전",
+      "category": "공모전",
+      "title": "도요타 디자인 영상 공모전 (TOYOTA DIRECTORSCUT 제5탄)",
+      "url": "https://artfuljapan.com/ko/news/article/01M8BKX6CZKGH8P5KAWYN04WD7/",
+      "applied_at": null,
+      "deadline": "2027-01-04 17:00",
+      "status": "모집 중 (미제출)",
+      "result": "미제출",
+      "note": "도요타 콘셉트카(FJ·Corolla Concept·IMV Origin) 미공개 스케치·CG 356점 무료 제공, 최우수작 도요타 아레나 도쿄 상영"
     }
   ]
 }
