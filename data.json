@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T15:05:00+09:00",
+  "updated_at": "2026-12-03T15:40:00+09:00",
   "entries": [
     {
       "id": "cnt-20261220-maekyung-aladdinx",
@@ -132,6 +132,174 @@
       "status": "모집 중 (미제출, 마감 임박)",
       "result": "미제출",
       "note": "접수 11-16~12-06, 발표 12-18. 생성형 AI 허용. 일반부 숏폼 금상 150만 원, 참가상 포함 총상금 930만 원. 공식 공고 kboat.or.kr/customerplaza/notice/26258"
+    },
+    {
+      "id": "cnt-20270104-hello-tomorrow",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "Hello Tomorrow Global Challenge 2027 (딥테크 창업경진대회)",
+      "url": "https://www.hello-tomorrow.org/challenge/hello-tomorrow-challenge",
+      "applied_at": null,
+      "deadline": "2027-01-04 23:59 CET",
+      "status": "모집 중 (미제출)",
+      "result": "미제출",
+      "note": "무료·지분 없음. 대상 €200,000 딥브라이트벤처스 투자, Deep Tech Pioneer 약 850팀 선정·투자자 매칭. 자격: 팀 2인 이상 딥테크 스타트업(법인 설립 전~Series B), 신기술·프로토타입. 제출: 피치덱 기반 온라인 지원서(약 90분). 2월 Pioneers 발표, 6/2~3 암스테르담 Summit 결선"
+    },
+    {
+      "id": "cnt-20261228-nexmuse",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "NEXMUSE AI Music Video Contest 2027 (국제 AI 뮤직비디오)",
+      "url": "https://nexmuse.kr/",
+      "applied_at": null,
+      "deadline": "2026-12-28 23:59",
+      "status": "모집 중 (미제출)",
+      "result": "미제출",
+      "note": "총상금 2,100만·32명. 일반부 대상 1,000만(금 300만·은 100만·동 30만×3·장려 10만×10), 대상·금상은 전문가 편곡·저작권 등록·아이돌 앨범 데뷔. 만 19세 이상 일반부, 개인·팀. 24명 AI 아이돌(MUSE) 중 1명 이상 사용, AI 음원 WAV 2~4분 + 뮤직비디오 MP4 2~4분 1080p, 유튜브 전체공개 URL. 서식 3종 PDF와 함께 aiartslab@gmail.com 접수. 영상·음원 100% 생성형 AI"
+    },
+    {
+      "id": "cnt-20270105-newtake-ai",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "뉴테이크 AI 영상 공모전 (NEW TAKE ON AI)",
+      "url": "https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05",
+      "applied_at": null,
+      "deadline": "2027-01-05 09:59",
+      "status": "모집 중 (미제출)",
+      "result": "미제출",
+      "note": "총 5,024만 원 상당(현금 2,200만). 종합 대상 1,000만+1,000만 상당 특전, AI 스토리텔링 최우수 각 250만, AI 광고 최우수 각 150만, Newtake Pick 16명. 만 14세 이상 개인·팀, 부문별 1편·최대 4편. 부문: AI 단편영화/드라마·AI 숏드라마·AI 브랜드 필름·AI 숏폼 광고. MP4 FHD·2GB 이내, AI-Kive 공개 업로드. 생성형 AI 필수·도구 기재, 실존 인물 모사·타 공모전 수상작 불가"
+    },
+    {
+      "id": "cnt-20261213-vivid-replay",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "제2회 VIVID AI 영상 공모전 RE:PLAY",
+      "url": "https://vivid.ing/support/notice/68?category=CONTEST",
+      "applied_at": null,
+      "deadline": "2026-12-13 23:59",
+      "status": "모집 중 (미제출, 마감 임박)",
+      "result": "미제출",
+      "note": "총상금 2,000만: 1등 500만 1명·2등 200만 3명·인기상 50만 18명. VIVID 회원 누구나, IP별 1편씩 총 6편. 제공 IP 6종(패트와 매트·리트와 메트·위리이야기·럭키짱·더 나이트·이카루스) 미션 기반. 30~120초·16:9·720p 이상, 작품과 프롬프트 제출. 발표 12-23, 시상 12-29"
+    },
+    {
+      "id": "cnt-20270131-pinup-concept",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "2027 핀업컨셉디자인어워드 (PIN UP Concept Design Award)",
+      "url": "https://pinup.or.kr/concept/",
+      "applied_at": null,
+      "deadline": "2027-01-31 23:59",
+      "status": "모집 중 (미제출)",
+      "result": "미제출",
+      "note": "총 상금 약 1,000만. 일반 Grand Prix 300만(1팀)·Gold 100만(5팀 이내), 트로피·상장·도록. 시디즈·연우 기업부문 별도. 대학(원)생·일반인 개인 또는 2인 팀, 순수 컨셉 디자인. 이미지 4장(190×250mm·1MB 이하 jpg RGB)+국문 500자·영문 700자+키워드 5개, 출품료 2만 원. 타 공모전 수상작·졸업전시작 출품 가능"
+    },
+    {
+      "id": "cnt-20261228-heritage-safety",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "2027 국가유산 재난안전 공모전 (국가유산청)",
+      "url": "https://www.xn--o39a5rglg9hq5qvyiili2xdbobhzaca.com/",
+      "applied_at": null,
+      "deadline": "2026-12-28 18:00",
+      "status": "모집 중 (미제출)",
+      "result": "미제출",
+      "note": "총 1,000만·12점(동영상 최우수 200만·우수 100만×2·장려 50만×3, 포스터 최우수 170만·우수 80만×2·장려 40만×3). 대한민국 국민 개인·3인 이내 팀. 동영상 쇼츠 1분/일반 5분·1920×1080, 포스터 A2 300dpi, 웹툰 20컷. AI 전적 활용 작품·무료 템플릿 작품 출품 불가. 주제에 'AI 기반 첨단기술 활용 국가유산 재난안전관리 아이디어' 포함"
+    },
+    {
+      "id": "cnt-20270222-idea",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "IDEA 2027 (International Design Excellence Awards)",
+      "url": "https://www.idsa.org/awards-recognitions/idea/",
+      "applied_at": null,
+      "deadline": "2027-02-22 23:59 EST",
+      "status": "모집 중 (미제출)",
+      "result": "미제출",
+      "note": "상금 없음·트로피, 세계 3대 디자인상. 정규 접수 2027-01-04~02-22, 막차 ~03-12. 출품료 Round1 $450(회원)/$750(비회원), Round2 $575/$815, 수상자 추가 비용 없음. 전 세계 프로·학생, 2025-03-01~2027-03-01 출시·완료 제품. 블라인드 심사"
+    },
+    {
+      "id": "cnt-20270630-koreadesign-exhibition",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "제62회 대한민국디자인전람회 (2027, KIDP)",
+      "url": "https://award.kidp.or.kr",
+      "applied_at": null,
+      "deadline": "2027-06-30 17:00 (예상)",
+      "status": "일정 미공고 (전년 기준 예상)",
+      "result": "미제출",
+      "note": "출품료 무료. 제61회(2026) 기준 총상금 8,500만·대상 3,000만(대통령상)·금상 2점 각 1,000만. 전 세계 프로·대학(원)생 만 19세 이상, 개인·5인 팀. 온라인 서류(이미지 5장) 후 1차 통과 시 현물. 61회 접수 2026-05-01~06-30 → 62회는 2027년 초 공고 확인 필요"
+    },
+    {
+      "id": "cnt-20270831-kstartup-2027",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "2027 올해의 K-스타트업 (구 도전! K-스타트업)",
+      "url": "https://www.k-startup.go.kr",
+      "applied_at": null,
+      "deadline": "2027-08-31 18:00 (예상)",
+      "status": "일정 미공고 (전년 기준 예상)",
+      "result": "미제출",
+      "note": "왕중왕전 총 8.9억: 대상 5억(대통령상)·최우수 1억·3~6위 각 5천만·7~10위 각 1천만·11~20위 각 5백만 + 후속 지원사업 15종 연계. 통합공고일 기준 업력 3년 이내·누적투자 30억 이하 창업기업 대표자(예비창업자는 '모두의 창업'으로 분리). 12개 예선리그 중 1개 선택, K-Startup 온라인 접수. 2026년은 3-27 통합공고·8-31 마감, AI리그 신설 → 2027년 3월 공고 예상. 피커프로젝트 업력 요건 확인 필요"
+    },
+    {
+      "id": "cnt-20261207-jnu-community",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "2026 지역사회 문제해결 창업아이디어 경진대회 (전남대·창진원)",
+      "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=view&boardID=5&cate=16&key=71060&page=1",
+      "applied_at": null,
+      "deadline": "2026-12-07 13:00",
+      "status": "준비 중 (최우선, D-4)",
+      "result": "미제출",
+      "note": "총 3,300만(상금 800만 + 사업화자금·기술인증 2,500만). 예비창업자·창업기업. 과제 3번 고령자 돌봄·사회적 고립에 빌리니 적합, 시제품 구현 완료 가점 최상위. 사업계획서 PDF 날인본을 jsb6168@jnu.ac.kr로 제출. 12-22 13:00~18:00 발표평가 대표자 1인 이상 실제 참석 필수"
+    },
+    {
+      "id": "cnt-20261215-envo-nextmove",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "ENVO Next Move 2026-27 (글로벌 모빌리티 디자인)",
+      "url": "https://envodrive.com/pages/next-move-mobility-design-contest-2026-27",
+      "applied_at": null,
+      "deadline": "2026-12-15 (CES 컷오프) / 2027-02-15 최종",
+      "status": "모집 중 (미제출, 무료)",
+      "result": "미제출",
+      "note": "무료, 전 세계 누구나 개인·4인 팀. ENVO UPT 모듈형 전기 플랫폼 기반 컨셉. 영문 제출, CAD 완성본 불필요. AI 생성 이미지·AI 기반 디자인 사용 불가(직접 스케치·CAD·일반 렌더만). CES 2027(1/6~9) ENVO 부스 전시 3작품, 그랑프리 ENVO 전기자전거. 12-15 전 제출 시 CES 전시 후보"
+    },
+    {
+      "id": "cnt-20261229-kvic-ai-video",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "한국벤처투자 「스타트업에 날개를!」 대국민 AI 영상 공모전",
+      "url": "https://www.kvic.or.kr/notice/kvic-notice/other-notice?id=5251",
+      "applied_at": null,
+      "deadline": "2026-12-29",
+      "status": "모집 중 (미제출)",
+      "result": "미제출",
+      "note": "총 500만 온누리상품권, 2개 부문 10편. 대한민국 국민 개인·3인 팀, 1인 1편. 1분 내외 세로형 9:16·1080×1920 이상 MP4. AI 활용 문구 3초 이상·한국벤처투자 CI 삽입 필수, 실존 기업·인물 사용 불가"
+    },
+    {
+      "id": "cnt-20270228-adesign-award",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "A' Industrial Design Award 2027",
+      "url": "https://competition.adesignaward.com/ada-category.php?C=104",
+      "applied_at": null,
+      "deadline": "2027-02-28",
+      "status": "모집 중 (미제출, 무료 제출)",
+      "result": "미제출",
+      "note": "업로드 무료, 72시간 내 무료 예비 점수·피드백. 노미네이션(심사 진입)은 유료. Key Visual 3600×3600px JPEG 필수, Documentation PDF 40쪽 이내. 링크의 C=104는 Concealed Category(비공개)로 홍보 목적 부적합 → Vehicle/Transportation 등 공개 카테고리 확인 후 제출"
+    },
+    {
+      "id": "cnt-20270120-reddot-concept",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "Red Dot Award: Design Concept 2027",
+      "url": "https://www.red-dot.org/design-concept/dates-fees",
+      "applied_at": null,
+      "deadline": "2027-01-20 (Early Bird)",
+      "status": "예산 결정 대기",
+      "result": "미제출",
+      "note": "유료: Early SGD 350(≈EUR 244)·Standard SGD 500·Late SGD 700. 2027-01-01 기준 만 30세 미만 Next Gen 30% 할인(김민석 님 29세 해당). 수상 시 Winner Package SGD 4,500부터 별도 의무. 심사 2027-05, 결과 06, 시상 09-30 싱가포르"
     }
   ]
 }
