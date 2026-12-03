@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T14:05:00+09:00",
+  "updated_at": "2026-12-03T14:40:00+09:00",
   "entries": [
     {
       "id": "evt-20261130-healing1375",
@@ -21,9 +21,57 @@
       "url": "https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do",
       "applied_at": null,
       "deadline": "2026-11-30",
-      "status": "캡차 입력 대기",
+      "status": "마감 종료(미제출)",
       "result": "미제출",
-      "note": "폼 입력 완료, 숫자 6자리 캡차 입력만 남음"
+      "note": "11-30 마감 경과. 폼 입력 후 숫자 6자리 캡차 단계에서 세션 만료로 제출하지 못함(추가 응모 불가)"
+    },
+    {
+      "id": "evt-20261203-sse-quiz",
+      "type": "무료 퀴즈",
+      "category": "무료 응모",
+      "title": "행정안전부×다음 「쉽게 배우는 사회연대경제」 이벤트 01 사회연대경제 능력고사",
+      "url": "https://campaign.daum-kg.net/2026sse/",
+      "applied_at": "2026-12-03",
+      "deadline": "2026-12-20",
+      "status": "응모 완료",
+      "result": "발표 대기 (2026-12-24 11:00 캠페인 페이지)",
+      "note": "5문항 100/100 제출, 완료 화면 참여자 34,096명. 경품 BBQ 황금올리브치킨+콜라 20명·투썸 아메리카노 100명. 캡처 browser/sse-12-event01-done-2026-12-03-142524.png"
+    },
+    {
+      "id": "evt-20261203-sse-type",
+      "type": "무료 참여형",
+      "category": "무료 응모",
+      "title": "행정안전부×다음 「쉽게 배우는 사회연대경제」 이벤트 02 함께 사는 세상, 나는 어떤 타입?",
+      "url": "https://campaign.daum-kg.net/2026sse/",
+      "applied_at": "2026-12-03",
+      "deadline": "2026-12-20",
+      "status": "응모 완료",
+      "result": "발표 대기 (2026-12-24 11:00)",
+      "note": "8문항 타입테스트 결과 '사회혁신 기획자형'. 카카오톡 공유 창은 열렸으나 공유하지 않고 닫음(공유는 선택). 완료 화면 참여자 34,235명. 경품 도미노피자 20명·이디야 100명. 캡처 browser/sse-26-event02-done-2026-12-03-142912.png"
+    },
+    {
+      "id": "evt-20261203-sse-puzzle",
+      "type": "무료 참여형",
+      "category": "무료 응모",
+      "title": "행정안전부×다음 「쉽게 배우는 사회연대경제」 이벤트 03 하나씩 맞추면, 함께 만드는 더 나은 사회",
+      "url": "https://campaign.daum-kg.net/2026sse/",
+      "applied_at": "2026-12-03",
+      "deadline": "2026-12-20",
+      "status": "응모 완료",
+      "result": "발표 대기 (2026-12-24 11:00)",
+      "note": "청년·돌봄·주거·에너지 4조각 퍼즐 완성 후 참여 완료. 완료 화면 참여자 34,307명. 경품 BHC 20명·메가MGC커피 100명. 캡처 browser/sse-35-event03-done-2026-12-03-143115.png"
+    },
+    {
+      "id": "evt-20261203-mocst-survey",
+      "type": "무료 설문",
+      "category": "무료 응모",
+      "title": "문화체육관광부 「2026 정부 디지털 소통 활동 온라인 평가」",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform",
+      "applied_at": "2026-12-03",
+      "deadline": "2026-12-13",
+      "status": "응모 완료",
+      "result": "발표 대기 (2026-12-17 인스타 스토리·대한민국 정부 네이버 블로그)",
+      "note": "6페이지 전 항목 작성·제출, '응답이 기록되었습니다' 확인. 응답 계정 sjssnrnsi97@gmail.com(이메일 비공개). 수집 항목은 성명·휴대전화번호(경품 발송)뿐. 경품 온누리상품권 3만원 50명·커피 교환권 450명. 캡처 browser/mocst-survey-done-2026-12-03-143518.png"
     },
     {
       "id": "cnt-20261214-smartcity-ai",
@@ -36,6 +84,42 @@
       "status": "준비 중 (가이드 메일 발송·리마인드 등록 완료)",
       "result": "미제출",
       "note": "Track 02 피커프로젝트(빌리니) / Track 01 개인(Figma 제품) 동시 검토 중"
+    },
+    {
+      "id": "cnt-20261211-chungnam-traffic",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "2026 충청남도 교통안전 포스터·숏폼 콘텐츠 공모전",
+      "url": "https://aindergarten.com/en/post/222/",
+      "applied_at": null,
+      "deadline": "2026-12-11 18:00",
+      "status": "모집 중 (미제출)",
+      "result": "미제출",
+      "note": "전 국민·개인 또는 2인 이내 팀. 부문 광고 포스터·60초 숏폼(AI 활용 가능). 총상금 600만 원, 숏폼 대상 200만·포스터 대상 100만, 총 8작품. 모빌리티·교통안전 주제라 전공 적합"
+    },
+    {
+      "id": "cnt-20261215-shortman-kalodata",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "숏만연구소 × 칼로데이터 AI 제품광고 공모전",
+      "url": "https://linkareer.com/activity/367212",
+      "applied_at": null,
+      "deadline": "2026-12-15 23:59",
+      "status": "모집 중 (미제출)",
+      "result": "미제출",
+      "note": "칼로클립 AI로 만든 세로형 9:16·15초~1분 제품 광고 영상. 1등 100만·2등 50만·3등 20만, 총 170만 원+상장. 신청 구글폼은 12-14까지, 출품작은 12-15 23:59까지 인스타 릴스 게시+영상 파일 제출. 선착순 100명 무료 크레딧. 응모 시 인스타그램 게시와 영상 2차 활용 동의 여부를 사용자가 정해야 함"
+    },
+    {
+      "id": "cnt-20261206-kboat",
+      "type": "상금 공모전",
+      "category": "공모전",
+      "title": "경륜·경정 건전화 공모전 (일반부/중·고등부 숏폼·포스터)",
+      "url": "https://www.synapseent.com/logit/contests/n1qxolvom7uc0dam4u0d9fvag5rr",
+      "applied_at": null,
+      "deadline": "2026-12-06",
+      "status": "모집 중 (미제출, 마감 임박)",
+      "result": "미제출",
+      "note": "접수 11-16~12-06, 발표 12-18. 생성형 AI 허용. 일반부 숏폼 금상 150만 원, 참가상 포함 총상금 930만 원. 공식 공고 kboat.or.kr/customerplaza/notice/26258"
     }
   ]
 }
